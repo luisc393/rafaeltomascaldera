@@ -1,6 +1,6 @@
 ---
 title: "Reducción al amor"
-date: 2009-06-01
+date: 2009-01-01
 genero: Ensayo
 publicacion: "*Metafísica y Persona. Filosofía, conocimiento y vida*, año 1, n.º 1, enero-junio de 2009, pp. 37-52. Escrito en memoria de Carlos Cardona, a los quince años de su muerte."
 alt: /en/writings/reduction-to-love/

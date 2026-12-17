@@ -3,8 +3,10 @@ permalink: /ensayos/
 alt: /en/writings/
 title: Ensayos y artículos
 antetitulo: La obra
-entradilla: Sus artículos de opinión y sus trabajos académicos. Los enlaces llevan a la publicación original.
+entradilla: Ensayos, conferencias y trabajos académicos, completos en esta web, y sus artículos de opinión con enlace a la publicación original.
 ---
+<h2>Textos completos</h2>
+{% include escritos.html %}
 <h2>Artículos</h2>
 <ul class="lista-textos">
 {% assign a = site.textos | where: "tipo", "articulo" | sort: "date" | reverse %}{% for t in a %}{% include texto.html t=t %}{% endfor %}

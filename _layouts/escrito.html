@@ -1,0 +1,37 @@
+---
+layout: default
+---
+{%- assign en = false -%}{%- if page.lang == 'en' -%}{%- assign en = true -%}{%- endif -%}
+{%- if en -%}
+  {%- assign piezas = site.escritos_en | sort: "date" -%}
+  {%- assign indice = '/en/writings/' -%}
+{%- else -%}
+  {%- assign piezas = site.escritos | sort: "date" -%}
+  {%- assign indice = '/ensayos/' -%}
+{%- endif -%}
+<article class="wrap pagina homenaje escrito">
+  <header class="pagina-cab">
+    <p class="antetitulo"><a href="{{ indice | relative_url }}">{% if en %}Writings{% else %}Textos completos{% endif %}</a>{% if page.genero %} · {{ page.genero }}{% endif %} · {{ page.anio | default: page.date | date: "%Y" }}</p>
+    <h1>{% if page.titulo_md %}{{ page.titulo_md | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% else %}{{ page.title }}{% endif %}</h1>
+    {% if page.subtitulo %}<p class="entradilla">{{ page.subtitulo }}</p>{% endif %}
+    <p class="homenaje-autor">Rafael Tomás Caldera</p>
+  </header>
+  <div class="prosa">
+    {{ content }}
+    <aside class="homenaje-fuente">
+      {% if page.publicacion %}<p>{% if en %}First published in Spanish: {% else %}Publicación original: {% endif %}{{ page.publicacion | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
+      {% if en %}
+      <p>English translation for this website, pending review by a native speaker. <a href="{{ page.alt | relative_url }}" hreflang="es">Read the original Spanish text</a>.</p>
+      {% else %}
+      <p>Se reproduce con autorización. Texto cotejado con el original; se han corregido erratas menores.{% if page.alt %} <a href="{{ page.alt | relative_url }}" hreflang="en">English translation</a>.{% endif %}</p>
+      {% endif %}
+    </aside>
+    <nav class="homenaje-nav" aria-label="{% if en %}Other writings{% else %}Otros textos{% endif %}">
+      {%- for p in piezas -%}{%- if p.url == page.url -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+      {%- assign ant = i | minus: 1 -%}{%- assign sig = i | plus: 1 -%}
+      {% if i > 0 %}<a href="{{ piezas[ant].url | relative_url }}">← {{ piezas[ant].title }}</a>{% else %}<span></span>{% endif %}
+      {% if sig < piezas.size %}<a href="{{ piezas[sig].url | relative_url }}">{{ piezas[sig].title }} →</a>{% endif %}
+    </nav>
+    <p><a class="volver" href="{{ indice | relative_url }}">← {% if en %}All writings{% else %}Todos los textos{% endif %}</a></p>
+  </div>
+</article>

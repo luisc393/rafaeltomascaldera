@@ -4,8 +4,10 @@ alt: /ensayos/
 permalink: /en/writings/
 title: Writings
 antetitulo: His work
-entradilla: Essays, academic papers, speeches and lectures. All are in Spanish; links go to the original publication.
+entradilla: Essays, lectures and academic papers in full, in English translation, followed by his opinion pieces and other writings in Spanish, with links to the original publication.
 ---
+<h2>Full texts in English</h2>
+{% include escritos.html %}
 {% assign grupos = "articulo:Essays and opinion pieces,academico:Academic papers,discurso:Speeches and lectures" | split: "," %}
 {% for g in grupos %}
 {% assign par = g | split: ":" %}
@@ -13,7 +15,7 @@ entradilla: Essays, academic papers, speeches and lectures. All are in Spanish; 
 <ul class="lista-textos">
 {% assign a = site.textos | where: "tipo", par[0] | sort: "date" | reverse %}{% for t in a %}
 <li class="texto">
-  <a href="{{ t.enlace }}" rel="noopener" target="_blank" hreflang="es">{{ t.title }}</a>
+  {% if t.pagina_en %}<a href="{{ t.pagina_en | relative_url }}">{{ t.title }}</a>{% else %}<a href="{{ t.enlace }}" rel="noopener" target="_blank" hreflang="es">{{ t.title }}</a>{% endif %}
   <span class="meta">{{ t.fuente }} · {% if t.tipo == 'articulo' %}{{ t.date | date: "%B %Y" }}{% else %}{{ t.date | date: "%Y" }}{% endif %}</span>
 </li>{% endfor %}
 </ul>

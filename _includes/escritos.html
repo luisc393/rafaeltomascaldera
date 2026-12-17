@@ -1,0 +1,9 @@
+{%- if page.lang == 'en' -%}{%- assign lista = site.escritos_en | sort: "date" | reverse -%}{%- else -%}{%- assign lista = site.escritos | sort: "date" | reverse -%}{%- endif -%}
+<ul class="lista-textos">
+{%- for t in lista %}
+<li class="texto">
+  <a href="{{ t.url | relative_url }}">{{ t.title }}</a>
+  <span class="meta">{% if t.genero %}{{ t.genero }} · {% endif %}{{ t.anio | default: t.date | date: "%Y" }}</span>
+</li>
+{%- endfor %}
+</ul>

@@ -21,6 +21,12 @@ collections:
   homenaje_en:
     output: true
     permalink: /en/papel-literario-2026/:name/
+  escritos:
+    output: true
+    permalink: /escritos/:name/
+  escritos_en:
+    output: true
+    permalink: /en/writings/:name/
 defaults:
   - scope: { type: libros }
     values: { layout: libro }
@@ -28,6 +34,10 @@ defaults:
     values: { layout: homenaje }
   - scope: { type: homenaje_en }
     values: { layout: homenaje, lang: en }
+  - scope: { type: escritos }
+    values: { layout: escrito }
+  - scope: { type: escritos_en }
+    values: { layout: escrito, lang: en }
   - scope: { path: "" }
     values: { layout: page }
 exclude: [README.md, CLAUDE.md]

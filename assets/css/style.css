@@ -251,3 +251,10 @@ h2 { font-size: clamp(26px, 3.5vw, 34px); margin: 1.6em 0 .5em; }
 .bc-ficha .comprar { display: flex; flex-wrap: wrap; gap: 10px; }
 .bc-pasos { display: flex; justify-content: space-between; gap: 16px; font-family: var(--sans); font-size: 14px; border-top: 1px solid var(--linea); padding-top: 14px; margin-top: 28px; }
 .bc-pasos a:last-child { text-align: right; }
+
+/* Biblioteca Caldera en la portada */
+.bc-portada { background: var(--papel-2); border-top: 1px solid var(--linea); padding: 34px 0 20px; margin-top: 24px; }
+.bc-portada h2 { margin-top: .15em; }
+.bc-portada-grid { display: grid; gap: 18px 40px; align-items: end; }
+@media (min-width: 900px) { .bc-portada-grid { grid-template-columns: 1fr 1.25fr; } }
+.bc-estante-portada { --alto: 230px; justify-content: center; margin: 0; }

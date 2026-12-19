@@ -51,6 +51,22 @@ title: Rafael Tomás Caldera
   </div>
 </section>
 
+<section class="bc-portada">
+  <div class="wrap bc-portada-grid">
+    <div>
+      <p class="antetitulo">Biblioteca Caldera</p>
+      <h2>Una vida en libros</h2>
+      <p>La vida de Rafael Caldera (1916–2009), padre de Rafael Tomás, contada por etapas con {{ site.biblioteca | size }} libros para leer y descargar gratis. Varios los preparó, ordenó o prologó su hijo.</p>
+      <p><a class="boton" href="{{ '/biblioteca-caldera/' | relative_url }}">Entrar a la biblioteca</a></p>
+    </div>
+    <div class="bc-estante bc-estante-portada" aria-hidden="true">
+      {% assign muestra = site.biblioteca | sort: "anio" %}
+      {% for l in muestra %}{% if l.rtc or l.slug == "derecho-del-trabajo" or l.slug == "ganar-la-patria" or l.slug == "de-carabobo-a-puntofijo" or l.slug == "habla-el-presidente-i" or l.slug == "moldes-para-la-fragua" %}{% assign pg = l.descargas[0].paginas | default: 200 %}
+      <a class="bc-lomo bc-{{ l.tipo }}" href="{{ l.url | relative_url }}" style="--pg: {{ pg }}" tabindex="-1"><span class="bc-lomo-titulo">{{ l.lomo | default: l.title }}</span>{% if l.rtc %}<span class="bc-lomo-rtc">★</span>{% endif %}<span class="bc-lomo-anio">{{ l.anio }}</span></a>{% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
 <section class="franja">
   <div class="wrap franja-grid">
     <div><p class="cifra">20+</p><p>libros publicados en Caracas, Madrid, Pamplona, París y Budapest</p></div>

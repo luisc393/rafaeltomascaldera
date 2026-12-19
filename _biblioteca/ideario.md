@@ -7,6 +7,7 @@ etapa: presidencia1
 tipo: obra
 edicion: "Barcelona, Ediciones Ariel, Colección Demos, 1970. Prólogo de Alceu Amoroso Lima."
 resumen: "Introducción básica al pensamiento político de Rafael Caldera, preparada por su hijo Rafael Tomás con veinticuatro años."
+alt: /en/caldera-library/ideario/
 descargas:
   - { archivo: caldera-ideario.pdf, paginas: 329, mb: 41.3 }
 ---

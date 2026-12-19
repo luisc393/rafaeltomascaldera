@@ -5,6 +5,7 @@ etapa: formacion
 tipo: obra
 edicion: "Tesis doctoral, 1939. 2.ª ed.: Buenos Aires, El Ateneo, 1960 (3.ª reimpresión aumentada, 1972), tomo I."
 resumen: "El tratado con el que se doctoró en 1939 y que fue durante décadas obra de consulta del Derecho laboral venezolano."
+alt: /en/caldera-library/derecho-del-trabajo/
 descargas:
   - { archivo: caldera-derecho-del-trabajo.pdf, paginas: 633, mb: 87.2 }
 ---

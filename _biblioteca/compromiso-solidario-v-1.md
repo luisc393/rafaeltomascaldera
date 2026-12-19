@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 8
 edicion: "Caracas, Ediciones de la Presidencia de la República, 1998."
 resumen: "Discursos del quinto año de la segunda presidencia (1998). Enero a junio de 1998."
+alt: /en/caldera-library/compromiso-solidario-v-1/
 descargas:
   - { archivo: caldera-compromiso-solidario-v-1.pdf, paginas: 682, mb: 14.9 }
 ---

@@ -6,6 +6,7 @@ etapa: senador
 tipo: sobre
 edicion: "Caracas, Ávila Arte, 1988."
 resumen: "Retrato de la infancia y la juventud de Caldera: San Felipe, la adopción por sus tíos, el colegio San Ignacio, la universidad y la UNE."
+alt: /en/caldera-library/semblanza-del-joven-rafael-caldera/
 descargas:
   - { archivo: caldera-semblanza-del-joven-rafael-caldera.pdf, paginas: 220, mb: 17.2 }
 ---

@@ -5,6 +5,7 @@ etapa: presidencia1
 tipo: obra
 edicion: "Caracas, Oficina Central de Información, 1.ª ed., diciembre de 1971 (2.ª ed. aumentada, marzo de 1972)."
 resumen: "Antología temática de frases y definiciones del presidente Caldera, pensada como introducción a su pensamiento."
+alt: /en/caldera-library/seleccion-de-conceptos/
 descargas:
   - { archivo: caldera-seleccion-de-conceptos.pdf, paginas: 226, mb: 13.0 }
 ---

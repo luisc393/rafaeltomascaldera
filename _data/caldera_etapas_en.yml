@@ -1,0 +1,72 @@
+- id: formacion
+  titulo: The formative years
+  anios: "1916–1945"
+  texto: >-
+    Rafael Antonio Caldera Rodríguez was born in San Felipe, Yaracuy, on 24 January 1916. He studied law at the Central University of Venezuela and, after Gómez's death, entered public life through two doors at once: the Catholic student movement and the country's new labour legislation. At nineteen he published his biography of Andrés Bello; at twenty-three, the treatise that would remain the standard reference on Venezuelan labour law for decades.
+  hitos:
+    - { anio: "1936", texto: "Deputy director of the National Labour Office and one of the leaders of the National Students' Union (UNE)." }
+    - { anio: "1939", texto: "Doctorate in Political Science with the thesis “Derecho del Trabajo” (Labour Law)." }
+    - { anio: "1941", texto: "Marries Alicia Pietri. Elected to the National Congress." }
+    - { anio: "1943", texto: "Professor of Sociology and Labour Law at the Central University." }
+    - { anio: "1945", texto: "Attorney General of the Nation. His son Rafael Tomás is born on 19 December.", rtc: true }
+- id: copei
+  titulo: COPEI and the years of resistance
+  anios: "1946–1958"
+  texto: >-
+    On 13 January 1946 he founded COPEI, the Christian Democratic party that would accompany almost all of his public life. He was a member of the 1946 Constituent Assembly and a presidential candidate in 1947. After the 1948 coup and throughout the Pérez Jiménez dictatorship he stayed in the country, in a civic opposition that led to his imprisonment in 1957 and to exile in January 1958.
+  hitos:
+    - { anio: "1946", texto: "Founds COPEI (13 January). Member of the Constituent Assembly." }
+    - { anio: "1952", texto: "COPEI takes part in the elections called by the military junta: “We choose to fight!”." }
+    - { anio: "1957", texto: "Arrested by the political police on 20 August; goes into exile early in 1958." }
+- id: republica
+  titulo: The civil republic
+  anios: "1958–1968"
+  texto: >-
+    Back in Venezuela on 1 February 1958, he signed with Rómulo Betancourt and Jóvito Villalba the Pact of Puntofijo, named after his house. He presided over the Chamber of Deputies, took part in drafting the 1961 Constitution and developed a Latin American vision of Christian democracy, development and international social justice.
+  hitos:
+    - { anio: "1958", texto: "Pact of Puntofijo, signed at his home in Caracas." }
+    - { anio: "1961", texto: "New Constitution, which he helped to draft." }
+    - { anio: "1968", texto: "Elected President of the Republic; proclaimed on 11 December." }
+- id: presidencia1
+  titulo: First presidency
+  anios: "1969–1974"
+  texto: >-
+    On 11 March 1969 he took office: for the first time in the country's history a government handed power to an opposition party. His administration is remembered for the pacification of the guerrilla conflict, his weekly dialogue with the press and a foreign policy of “pluralist solidarity” with Latin America. The great series of speeches and press conferences published by the Presidency date from these years.
+  hitos:
+    - { anio: "1969", texto: "Takes office on 11 March. Policy of pacification." }
+    - { anio: "1970", texto: "Rafael Tomás, aged twenty-four, edits his father's “Ideario” for Ediciones Ariel.", rtc: true }
+    - { anio: "1973", texto: "Official tour of six South American countries." }
+- id: senador
+  titulo: Senator for life
+  anios: "1974–1993"
+  texto: >-
+    On leaving office he took up his seat as senator for life and used it, in his own words, to open paths. He defended the nationalization of oil, presided over the Inter-Parliamentary Union and returned to teaching and writing. His speeches to Congress after the Caracazo of 1989 and the coup attempt of 4 February 1992 marked his return to the front line of politics.
+  hitos:
+    - { anio: "1975", texto: "Speech on the nationalization of oil." }
+    - { anio: "1979", texto: "President of the Inter-Parliamentary Union (1979–1982)." }
+    - { anio: "1992", texto: "Speech to Congress after the coup attempt of 4 February." }
+    - { anio: "1993", texto: "Leaves COPEI, founds Convergencia and wins the elections of 5 December." }
+- id: presidencia2
+  titulo: Second presidency
+  anios: "1994–1999"
+  texto: >-
+    He took office on 2 February 1994, aged seventy-eight, in the midst of a severe banking and fiscal crisis, and completed the last constitutional term of the twentieth century. The Presidency collected his speeches in the series “Compromiso solidario”, a continuation of the “Metas de Venezuela” of his first term.
+  hitos:
+    - { anio: "1994", texto: "Takes office on 2 February." }
+    - { anio: "1997", texto: "7th Ibero-American Summit on Margarita Island." }
+    - { anio: "1999", texto: "Hands over the presidency on 2 February." }
+- id: ultimos
+  titulo: The last years
+  anios: "1999–2009"
+  texto: >-
+    Out of power, he wrote to defend the memory of the civil republic against an official narrative that denied it. He died in Caracas on 24 December 2009, a month before his ninety-fourth birthday.
+  hitos:
+    - { anio: "2009", texto: "Dies in Caracas on 24 December." }
+- id: legado
+  titulo: The Rafael Caldera Library
+  anios: "2010–2016"
+  texto: >-
+    After his death, the Tomás Liscano Foundation and his heirs reissued his work in the Biblioteca Rafael Caldera (Editorial Dahbar and Cyngular), each volume with a foreword by a different voice from Venezuelan public life. His children contributed testimony and editing: Juan José Caldera wrote his memoirs and Rafael Tomás prefaced several of these books.
+  hitos:
+    - { anio: "2014", texto: "First volumes of the Biblioteca Rafael Caldera." }
+    - { anio: "2015", texto: "“Frente a Chávez” (Facing Chávez), with a foreword by Rafael Tomás Caldera.", rtc: true }

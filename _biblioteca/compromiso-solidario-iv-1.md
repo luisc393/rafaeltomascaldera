@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 6
 edicion: "Caracas, Ediciones de la Presidencia de la República, 1998."
 resumen: "Discursos del cuarto año de la segunda presidencia (1997). Enero a junio de 1997."
+alt: /en/caldera-library/compromiso-solidario-iv-1/
 descargas:
   - { archivo: caldera-compromiso-solidario-iv-1.pdf, paginas: 636, mb: 13.7 }
 ---

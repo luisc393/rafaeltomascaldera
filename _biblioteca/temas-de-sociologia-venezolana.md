@@ -6,6 +6,7 @@ etapa: presidencia1
 tipo: obra
 edicion: "Caracas, Editorial Tiempo Nuevo, 1973."
 resumen: "Cinco ensayos de interpretación sociológica de Venezuela, rescatados por dos de sus hijos."
+alt: /en/caldera-library/temas-de-sociologia-venezolana/
 descargas:
   - { archivo: caldera-temas-de-sociologia-venezolana.pdf, paginas: 201, mb: 23.4 }
 ---

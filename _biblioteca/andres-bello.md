@@ -6,6 +6,7 @@ etapa: formacion
 tipo: obra
 edicion: "1.ª ed.: Caracas, Parra León Hermanos, 1935. Edición digital: Caracas, Cyngular, 2015, con prólogo de Francisco Javier Pérez."
 resumen: "La biografía intelectual de Bello que Caldera escribió a los diecinueve años: el hombre, el filósofo, el artista, el filólogo, el pedagogo y el jurista."
+alt: /en/caldera-library/andres-bello/
 descargas:
   - { archivo: caldera-andres-bello.pdf, paginas: 246, mb: 1.0 }
 ---

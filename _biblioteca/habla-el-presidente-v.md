@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 5
 edicion: "Caracas, Ediciones de la Presidencia de la República, 1974. Período: 15 de marzo de 1973 – 28 de febrero de 1974."
 resumen: "Las ruedas de prensa semanales del presidente Caldera entre el 15 de marzo de 1973 – 28 de febrero de 1974."
+alt: /en/caldera-library/habla-el-presidente-v/
 descargas:
   - { archivo: caldera-habla-el-presidente-v.pdf, paginas: 737, mb: 23.2 }
 ---

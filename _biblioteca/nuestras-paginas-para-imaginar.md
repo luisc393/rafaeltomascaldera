@@ -6,6 +6,7 @@ etapa: presidencia2
 tipo: sobre
 edicion: "Caracas, Ediciones de la Presidencia de la República, julio de 1998."
 resumen: "Antología de los libros infantiles «Páginas para imaginar» que Alicia Pietri de Caldera regaló a los niños de Venezuela desde 1969."
+alt: /en/caldera-library/nuestras-paginas-para-imaginar/
 descargas:
   - { archivo: caldera-nuestras-paginas-para-imaginar.pdf, paginas: 348, mb: 22.7 }
 ---

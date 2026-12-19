@@ -6,6 +6,7 @@ etapa: legado
 tipo: obra
 edicion: "Caracas, Editorial Dahbar, Cyngular y Fundación Tomás Liscano, 2015 (Biblioteca Rafael Caldera)."
 resumen: "Los artículos de Caldera sobre el chavismo, con un estudio de Juan José Caldera sobre el sobreseimiento de 1994 y un prólogo de Rafael Tomás."
+alt: /en/caldera-library/frente-a-chavez/
 descargas:
   - { archivo: caldera-frente-a-chavez.pdf, paginas: 140, mb: 2.1 }
 ---

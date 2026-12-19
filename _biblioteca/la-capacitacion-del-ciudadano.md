@@ -7,6 +7,7 @@ etapa: presidencia1
 tipo: sobre
 edicion: "Bogotá, Canal Ramírez-Antares, 1971."
 resumen: "Ensayo biográfico del escritor colombiano Gonzalo Canal Ramírez sobre Caldera y el socialcristianismo venezolano."
+alt: /en/caldera-library/la-capacitacion-del-ciudadano/
 descargas:
   - { archivo: caldera-la-capacitacion-del-ciudadano.pdf, paginas: 298, mb: 34.6 }
 ---

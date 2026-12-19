@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 5
 edicion: "Caracas, Oficina Central de Información, 1974."
 resumen: "Los discursos más importantes del quinto año de la primera presidencia de Caldera."
+alt: /en/caldera-library/metas-de-venezuela-ix/
 descargas:
   - { archivo: caldera-metas-de-venezuela-ix.pdf, paginas: 389, mb: 46.5 }
 ---

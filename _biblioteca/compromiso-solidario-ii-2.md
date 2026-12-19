@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 3
 edicion: "Caracas, Ediciones de la Presidencia de la República, 1996."
 resumen: "Discursos del segundo año de la segunda presidencia (1995). Agosto a diciembre de 1995."
+alt: /en/caldera-library/compromiso-solidario-ii-2/
 descargas:
   - { archivo: caldera-compromiso-solidario-ii-2.pdf, paginas: 513, mb: 9.7 }
 ---

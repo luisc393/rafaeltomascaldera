@@ -7,6 +7,7 @@ etapa: presidencia1
 tipo: sobre
 edicion: "Caracas, Centro Simón Bolívar, 1973. Fotografías de Petre Maxim."
 resumen: "Libro ilustrado sobre La Casona, la residencia presidencial, sus jardines y su colección de arte venezolano."
+alt: /en/caldera-library/la-casona/
 descargas:
   - { archivo: caldera-la-casona.pdf, paginas: 118, mb: 14.7 }
 ---

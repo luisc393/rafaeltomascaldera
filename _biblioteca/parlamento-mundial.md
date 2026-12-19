@@ -7,6 +7,7 @@ etapa: senador
 tipo: discursos
 edicion: "Caracas, Ediciones del Congreso de la República, 1984."
 resumen: "Sus discursos como presidente del Consejo de la Unión Interparlamentaria Mundial entre 1979 y 1982."
+alt: /en/caldera-library/parlamento-mundial/
 descargas:
   - { archivo: caldera-parlamento-mundial.pdf, paginas: 364, mb: 25.5 }
 ---

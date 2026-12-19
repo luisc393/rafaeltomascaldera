@@ -8,6 +8,7 @@ etapa: ultimos
 tipo: sobre
 edicion: "Caracas, colección La Iglesia en la Venezuela republicana, vol. VII/5, 2010."
 resumen: "La relación de Caldera con la Iglesia: la educación católica, el Convenio con la Santa Sede, el Ordinariato Militar y José Gregorio Hernández."
+alt: /en/caldera-library/hombre-de-la-patria-y-de-la-iglesia/
 descargas:
   - { archivo: caldera-hombre-de-la-patria-y-de-la-iglesia.pdf, paginas: 116, mb: 15.6 }
 ---

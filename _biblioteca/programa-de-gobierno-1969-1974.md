@@ -6,6 +6,7 @@ etapa: republica
 tipo: obra
 edicion: "Programa de la campaña de 1968. 2.ª ed.: Caracas, Oficina Central de Información, 1970, con anexos sobre su cumplimiento."
 resumen: "El programa con que Caldera ganó las elecciones de 1968: principios, diagnóstico del país y planes de desarrollo."
+alt: /en/caldera-library/programa-de-gobierno-1969-1974/
 descargas:
   - { archivo: caldera-programa-de-gobierno-1969-1974.pdf, paginas: 352, mb: 56.4 }
 ---

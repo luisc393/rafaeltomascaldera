@@ -6,6 +6,7 @@ etapa: senador
 tipo: sobre
 edicion: "Caracas, Ediciones del Congreso de la República, 1988."
 resumen: "El catálogo de todo lo publicado por y sobre Caldera hasta 1988, con índices cronológico, onomástico, de materias y de seudónimos."
+alt: /en/caldera-library/bibliografia-de-rafael-caldera/
 descargas:
   - { archivo: caldera-bibliografia-de-rafael-caldera.pdf, paginas: 385, mb: 27.2 }
 ---

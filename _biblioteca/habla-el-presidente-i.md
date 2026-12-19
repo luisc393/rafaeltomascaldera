@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 1
 edicion: "Caracas, Ediciones de la Presidencia de la República, 1970. Período: 20 de marzo de 1969 – 5 de marzo de 1970."
 resumen: "Las ruedas de prensa semanales del presidente Caldera entre el 20 de marzo de 1969 – 5 de marzo de 1970."
+alt: /en/caldera-library/habla-el-presidente-i/
 descargas:
   - { archivo: caldera-habla-el-presidente-i.pdf, paginas: 674, mb: 20.3 }
 ---

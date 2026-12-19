@@ -7,6 +7,7 @@ etapa: presidencia2
 tipo: sobre
 edicion: "Caracas, Editorial Panapo, 1997."
 resumen: "Las dos visitas oficiales de Caldera al Brasil, en 1994 y 1996: programas, fotografías, acuerdos y discursos."
+alt: /en/caldera-library/abriendo-caminos-para-la-historia/
 descargas:
   - { archivo: caldera-abriendo-caminos-para-la-historia.pdf, paginas: 303, mb: 37.3 }
 ---

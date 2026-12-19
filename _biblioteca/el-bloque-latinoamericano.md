@@ -5,6 +5,7 @@ etapa: republica
 tipo: obra
 edicion: "1.ª ed., enero de 1961. 3.ª ed. aumentada: Caracas, Oficina Central de Información, 1970, con prólogo de Gonzalo García Bustillos."
 resumen: "Ensayos y discursos sobre la unidad de América Latina como comunidad de naciones con un destino común."
+alt: /en/caldera-library/el-bloque-latinoamericano/
 descargas:
   - { archivo: caldera-el-bloque-latinoamericano.pdf, paginas: 368, mb: 12.7 }
 ---

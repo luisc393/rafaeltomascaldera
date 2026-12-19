@@ -6,6 +6,7 @@ etapa: presidencia1
 tipo: obra
 edicion: "1.ª ed. en castellano, 1972. Edición digital: Caracas, Convergencia, 2002."
 resumen: "Su síntesis más difundida sobre qué distingue a los partidos demócrata-cristianos: el elemento democrático y el elemento cristiano."
+alt: /en/caldera-library/especificidad-de-la-democracia-cristiana/
 descargas:
   - { archivo: caldera-especificidad-de-la-democracia-cristiana.pdf, paginas: 105, mb: 0.4 }
 ---

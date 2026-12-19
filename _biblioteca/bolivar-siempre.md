@@ -5,6 +5,7 @@ etapa: senador
 tipo: obra
 edicion: "Caracas, Academia Nacional de la Historia, colección El Libro Menor n.º 119, 1987."
 resumen: "Ensayos sobre distintas facetas de Bolívar: el hombre, su pensamiento sociológico, el estadista de la libertad y el nacionalismo latinoamericano."
+alt: /en/caldera-library/bolivar-siempre/
 descargas:
   - { archivo: caldera-bolivar-siempre.pdf, paginas: 262, mb: 27.4 }
 ---

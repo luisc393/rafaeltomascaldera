@@ -7,6 +7,7 @@ etapa: legado
 tipo: sobre
 edicion: "Caracas, julio de 2011 (texto mecanografiado)."
 resumen: "Biografía completa de Caldera, de San Felipe a su muerte, escrita por la exministra Mercedes Pulido de Briceño."
+alt: /en/caldera-library/biografia-mercedes-pulido/
 descargas:
   - { archivo: caldera-biografia-mercedes-pulido.pdf, paginas: 101, mb: 0.8 }
 ---

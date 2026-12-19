@@ -7,6 +7,7 @@ etapa: legado
 tipo: sobre
 edicion: "Caracas, 1.ª ed., octubre de 2014."
 resumen: "Las memorias de Juan José Caldera sobre sus padres, Rafael Caldera y Alicia Pietri, escritas para desmentir críticas sin fundamento."
+alt: /en/caldera-library/mi-testimonio/
 descargas:
   - { archivo: caldera-mi-testimonio.pdf, paginas: 224, mb: 0.7 }
 ---

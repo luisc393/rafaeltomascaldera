@@ -8,6 +8,7 @@ etapa: formacion
 tipo: sobre
 edicion: "Caracas, Colección Historia Contemporánea n.º 1, 1973."
 resumen: "Historia documentada de la Unión Nacional de Estudiantes, la UNE de 1936, semilla del movimiento socialcristiano venezolano."
+alt: /en/caldera-library/por-los-legitimos-ideales-une/
 descargas:
   - { archivo: caldera-por-los-legitimos-ideales-une.pdf, paginas: 258, mb: 32.2 }
 ---

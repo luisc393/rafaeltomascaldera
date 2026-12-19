@@ -27,6 +27,9 @@ collections:
   escritos_en:
     output: true
     permalink: /en/writings/:name/
+  biblioteca:
+    output: true
+    permalink: /biblioteca-caldera/:name/
 defaults:
   - scope: { type: libros }
     values: { layout: libro }
@@ -38,6 +41,8 @@ defaults:
     values: { layout: escrito }
   - scope: { type: escritos_en }
     values: { layout: escrito, lang: en }
+  - scope: { type: biblioteca }
+    values: { layout: biblioteca-libro }
   - scope: { path: "" }
     values: { layout: page }
 exclude: [README.md, CLAUDE.md]
@@ -46,3 +51,8 @@ exclude: [README.md, CLAUDE.md]
 editorial:
   nombre: Luis Felipe Capriles Editor
   url: https://luisfelipecaprileseditor.com/
+
+# Biblioteca Caldera: los PDF se sirven desde la publicación (release)
+# "biblioteca-caldera" del repositorio. Para mudarlos, cambia solo esta dirección.
+biblioteca:
+  descargas: https://github.com/luisc393/rafaeltomascaldera/releases/download/biblioteca-caldera/

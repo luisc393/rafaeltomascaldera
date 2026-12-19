@@ -1,0 +1,72 @@
+- id: formacion
+  titulo: Los años de formación
+  anios: "1916–1945"
+  texto: >-
+    Rafael Antonio Caldera Rodríguez nace en San Felipe, Yaracuy, el 24 de enero de 1916. Estudia Derecho en la Universidad Central de Venezuela y, a la muerte de Gómez, entra en la vida pública por dos puertas a la vez: el movimiento estudiantil católico y la naciente legislación del trabajo. A los diecinueve años publica su biografía de Andrés Bello; a los veintitrés, el tratado que sería por décadas libro de consulta del Derecho laboral venezolano.
+  hitos:
+    - { anio: "1936", texto: "Subdirector de la Oficina Nacional del Trabajo y uno de los animadores de la Unión Nacional de Estudiantes (UNE)." }
+    - { anio: "1939", texto: "Doctor en Ciencias Políticas con la tesis «Derecho del Trabajo»." }
+    - { anio: "1941", texto: "Se casa con Alicia Pietri. Es electo diputado al Congreso Nacional." }
+    - { anio: "1943", texto: "Profesor de Sociología y de Derecho del Trabajo en la Universidad Central." }
+    - { anio: "1945", texto: "Procurador General de la Nación. El 19 de diciembre nace su hijo Rafael Tomás.", rtc: true }
+- id: copei
+  titulo: COPEI y los años de la resistencia
+  anios: "1946–1958"
+  texto: >-
+    El 13 de enero de 1946 funda COPEI, el partido socialcristiano que acompañará casi toda su vida pública. Es constituyente en 1946 y candidato presidencial en 1947. Tras el golpe de 1948 y durante la dictadura de Pérez Jiménez permanece en el país, en una oposición cívica que lo lleva a la cárcel en 1957 y al exilio en enero de 1958.
+  hitos:
+    - { anio: "1946", texto: "Funda COPEI (13 de enero). Diputado a la Asamblea Constituyente." }
+    - { anio: "1952", texto: "COPEI acude a las elecciones convocadas por la Junta militar: «¡Escogemos la lucha!»." }
+    - { anio: "1957", texto: "Detenido por la Seguridad Nacional el 20 de agosto; sale al exilio a comienzos de 1958." }
+- id: republica
+  titulo: La república civil
+  anios: "1958–1968"
+  texto: >-
+    De regreso en Venezuela el 1 de febrero de 1958, firma con Rómulo Betancourt y Jóvito Villalba el Pacto de Puntofijo, que lleva el nombre de su casa. Preside la Cámara de Diputados, participa en la redacción de la Constitución de 1961 y madura una idea latinoamericana de la democracia cristiana, del desarrollo y de la justicia social internacional.
+  hitos:
+    - { anio: "1958", texto: "Pacto de Puntofijo, firmado en su casa de Caracas." }
+    - { anio: "1961", texto: "Nueva Constitución, en cuya redacción participa." }
+    - { anio: "1968", texto: "Electo presidente de la República; proclamado el 11 de diciembre." }
+- id: presidencia1
+  titulo: Primera presidencia
+  anios: "1969–1974"
+  texto: >-
+    El 11 de marzo de 1969 asume la presidencia: por primera vez en la historia del país un gobierno entrega el poder a un partido de la oposición. Su gobierno se recuerda por la pacificación, el diálogo semanal con la prensa y una política exterior de «solidaridad pluralista» con América Latina. De estos años son las grandes series de discursos y conferencias editadas por la Presidencia.
+  hitos:
+    - { anio: "1969", texto: "Toma de posesión el 11 de marzo. Política de pacificación." }
+    - { anio: "1970", texto: "Rafael Tomás, con veinticuatro años, prepara el «Ideario» de su padre para Ediciones Ariel.", rtc: true }
+    - { anio: "1973", texto: "Gira por seis países de América del Sur." }
+- id: senador
+  titulo: Senador vitalicio
+  anios: "1974–1993"
+  texto: >-
+    Al dejar el gobierno ocupa su escaño de senador vitalicio y lo usa, como él decía, para abrir caminos. Defiende la nacionalización del petróleo, preside la Unión Interparlamentaria Mundial y vuelve a la cátedra y al ensayo. Sus discursos ante el Congreso tras el Caracazo de 1989 y el 4 de febrero de 1992 marcan el regreso a la primera línea política.
+  hitos:
+    - { anio: "1975", texto: "Discurso sobre la nacionalización del petróleo." }
+    - { anio: "1979", texto: "Presidente de la Unión Interparlamentaria Mundial (1979–1982)." }
+    - { anio: "1992", texto: "Discurso en el Congreso tras el intento de golpe del 4 de febrero." }
+    - { anio: "1993", texto: "Deja COPEI, funda Convergencia y gana las elecciones del 5 de diciembre." }
+- id: presidencia2
+  titulo: Segunda presidencia
+  anios: "1994–1999"
+  texto: >-
+    Asume el 2 de febrero de 1994, a los setenta y ocho años, en medio de una grave crisis bancaria y fiscal. Completa el último período constitucional del siglo XX. La Presidencia recoge sus discursos en la serie «Compromiso solidario», continuación de las «Metas de Venezuela» de su primer gobierno.
+  hitos:
+    - { anio: "1994", texto: "Toma de posesión el 2 de febrero." }
+    - { anio: "1997", texto: "VII Cumbre Iberoamericana en la isla de Margarita." }
+    - { anio: "1999", texto: "Entrega la presidencia el 2 de febrero." }
+- id: ultimos
+  titulo: Los últimos años
+  anios: "1999–2009"
+  texto: >-
+    Ya fuera del poder, escribe para defender la memoria de la república civil frente al relato oficial que la desconoce. Muere en Caracas el 24 de diciembre de 2009, un mes antes de cumplir noventa y cuatro años.
+  hitos:
+    - { anio: "2009", texto: "Muere en Caracas el 24 de diciembre." }
+- id: legado
+  titulo: La Biblioteca Rafael Caldera
+  anios: "2010–2016"
+  texto: >-
+    Tras su muerte, la Fundación Tomás Liscano y sus herederos reeditan su obra en la Biblioteca Rafael Caldera (Editorial Dahbar y Cyngular), cada tomo con un prólogo de una voz distinta de la vida venezolana. Sus hijos aportan testimonio y edición: Juan José Caldera escribe sus memorias y Rafael Tomás prologa varios de estos libros.
+  hitos:
+    - { anio: "2014", texto: "Primeros tomos de la Biblioteca Rafael Caldera." }
+    - { anio: "2015", texto: "«Frente a Chávez», con prólogo de Rafael Tomás Caldera.", rtc: true }

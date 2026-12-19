@@ -57,7 +57,6 @@ editorial:
   nombre: Luis Felipe Capriles Editor
   url: https://luisfelipecaprileseditor.com/
 
-# Biblioteca Caldera: los PDF se sirven desde la publicación (release)
+# Biblioteca Caldera (no usar la clave «biblioteca»: choca con la colección): los PDF se sirven desde la publicación (release)
 # "biblioteca-caldera" del repositorio. Para mudarlos, cambia solo esta dirección.
-biblioteca:
-  descargas: https://github.com/luisc393/rafaeltomascaldera/releases/download/biblioteca-caldera/
+descargas_biblioteca: https://github.com/luisc393/rafaeltomascaldera/releases/download/biblioteca-caldera/

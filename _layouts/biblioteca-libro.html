@@ -34,7 +34,7 @@ layout: default
       {% if page.rtc %}<p class="bc-sello"><span aria-hidden="true">★</span> Rafael Tomás Caldera: {{ page.rtc }}</p>{% endif %}
       <p class="bc-resumen">{{ page.resumen }}</p>
       <p class="comprar">
-        {% for d in page.descargas %}<a class="boton{% unless forloop.first %} boton-sec{% endunless %}" href="{{ site.biblioteca.descargas }}{{ d.archivo }}" download>{% if page.lang == 'en' %}Download PDF{% else %}Descargar PDF{% endif %}{% if d.etiqueta %} · {{ d.etiqueta }}{% endif %}</a>{% endfor %}
+        {% for d in page.descargas %}<a class="boton{% unless forloop.first %} boton-sec{% endunless %}" href="{{ site.descargas_biblioteca }}{{ d.archivo }}" download>{% if page.lang == 'en' %}Download PDF{% else %}Descargar PDF{% endif %}{% if d.etiqueta %} · {{ d.etiqueta }}{% endif %}</a>{% endfor %}
       </p>
       <p class="meta">{% for d in page.descargas %}{{ d.paginas }} {% if page.lang == 'en' %}pages{% else %}páginas{% endif %}, {{ d.mb | round: 0 | at_least: 1 }} MB{% unless forloop.last %} · {% endunless %}{% endfor %}. {% if page.lang == 'en' %}Searchable text (OCR).{% else %}Con texto buscable (OCR).{% endif %}</p>
       <div class="prosa">{{ content }}</div>

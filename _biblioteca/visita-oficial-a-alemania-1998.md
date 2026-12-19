@@ -7,6 +7,7 @@ etapa: presidencia2
 tipo: sobre
 edicion: "Múnich, Edition Schulz, 1998. Edición bilingüe alemán-español."
 resumen: "Álbum bilingüe de la visita de Estado de Caldera a Alemania en marzo de 1998."
+alt: /en/caldera-library/visita-oficial-a-alemania-1998/
 descargas:
   - { archivo: caldera-visita-oficial-a-alemania-1998.pdf, paginas: 140, mb: 18.0 }
 ---

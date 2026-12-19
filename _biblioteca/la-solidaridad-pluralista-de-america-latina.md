@@ -6,6 +6,7 @@ etapa: presidencia1
 tipo: discursos
 edicion: "Caracas, Oficina Central de Información, 1973."
 resumen: "Los discursos de la gira presidencial de febrero de 1973 por Colombia, Ecuador, Chile, Argentina, Bolivia y Perú."
+alt: /en/caldera-library/la-solidaridad-pluralista-de-america-latina/
 descargas:
   - { archivo: caldera-la-solidaridad-pluralista-de-america-latina.pdf, paginas: 301, mb: 20.8 }
 ---

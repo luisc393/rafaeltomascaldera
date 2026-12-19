@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 1
 edicion: "Caracas, Oficina Central de Información, 1970."
 resumen: "Los discursos más importantes del primer año de la primera presidencia de Caldera."
+alt: /en/caldera-library/metas-de-venezuela-i/
 descargas:
   - { archivo: caldera-metas-de-venezuela-i.pdf, paginas: 316, mb: 34.2 }
 ---

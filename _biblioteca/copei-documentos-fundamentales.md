@@ -7,6 +7,7 @@ etapa: copei
 tipo: sobre
 edicion: "Caracas, Ediciones Centauro, 1981 (reedición del número especial del semanario COPEI de 1947)."
 resumen: "Las cinco piezas con que nació COPEI en 1946, entre ellas dos discursos de su fundador."
+alt: /en/caldera-library/copei-documentos-fundamentales/
 descargas:
   - { archivo: caldera-copei-documentos-fundamentales.pdf, paginas: 191, mb: 20.3 }
 ---

@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 4
 edicion: "Caracas, Ediciones de la Presidencia de la República, 1973. Período: 16 de marzo de 1972 – 8 de marzo de 1973."
 resumen: "Las ruedas de prensa semanales del presidente Caldera entre el 16 de marzo de 1972 – 8 de marzo de 1973."
+alt: /en/caldera-library/habla-el-presidente-iv/
 descargas:
   - { archivo: caldera-habla-el-presidente-iv.pdf, paginas: 730, mb: 26.5 }
 ---

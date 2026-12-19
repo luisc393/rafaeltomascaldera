@@ -6,6 +6,7 @@ etapa: legado
 tipo: discursos
 edicion: "Caracas, Editorial Dahbar, Cyngular y Fundación Tomás Liscano, 2016 (Biblioteca Rafael Caldera). Prólogo de Gehard Cartay Ramírez."
 resumen: "Sus grandes discursos políticos de 1946 a 1992, de la fundación de COPEI al 4 de febrero."
+alt: /en/caldera-library/ganar-la-patria/
 descargas:
   - { archivo: caldera-ganar-la-patria.pdf, paginas: 222, mb: 1.9 }
 ---

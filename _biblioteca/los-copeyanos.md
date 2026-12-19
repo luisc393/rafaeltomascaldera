@@ -6,6 +6,7 @@ etapa: senador
 tipo: sobre
 edicion: "Caracas, Ediciones Centauro, 1982."
 resumen: "Cuatro conferencias sobre la historia de los socialcristianos venezolanos, desde antes de COPEI hasta 1982."
+alt: /en/caldera-library/los-copeyanos/
 descargas:
   - { archivo: caldera-los-copeyanos.pdf, paginas: 201, mb: 22.3 }
 ---

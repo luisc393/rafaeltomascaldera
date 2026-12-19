@@ -6,6 +6,7 @@ etapa: legado
 tipo: obra
 edicion: "Caracas, Editorial Dahbar, Cyngular y Fundación Tomás Liscano, 2014 (Biblioteca Rafael Caldera). Presentación de Fernando Luis Egaña."
 resumen: "La pobreza, el desempleo, la marginalidad, la corrupción, el populismo y la tentación caudillista como desafíos de la democracia."
+alt: /en/caldera-library/los-desafios-a-la-gobernabilidad-democratica/
 descargas:
   - { archivo: caldera-los-desafios-a-la-gobernabilidad-democratica.pdf, paginas: 148, mb: 1.1 }
 ---

@@ -5,6 +5,7 @@ etapa: legado
 tipo: obra
 edicion: "Caracas, Editorial Dahbar, Cyngular y Fundación Tomás Liscano, 2014 (Biblioteca Rafael Caldera). Prólogo de Asdrúbal Aguiar."
 resumen: "Cinco textos sobre la idea más propia de Caldera: el bien común universal y la justicia social entre las naciones."
+alt: /en/caldera-library/justicia-social-internacional/
 descargas:
   - { archivo: caldera-justicia-social-internacional.pdf, paginas: 124, mb: 2.2 }
 ---

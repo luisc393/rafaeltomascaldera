@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 2
 edicion: "Caracas, Oficina Central de Información, 1971."
 resumen: "Los discursos más importantes del segundo año de la primera presidencia de Caldera."
+alt: /en/caldera-library/metas-de-venezuela-iii/
 descargas:
   - { archivo: caldera-metas-de-venezuela-iii.pdf, paginas: 428, mb: 27.1 }
 ---

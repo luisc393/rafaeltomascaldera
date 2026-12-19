@@ -6,6 +6,7 @@ etapa: legado
 tipo: obra
 edicion: "Caracas, Editorial Dahbar, Cyngular y Fundación Tomás Liscano, 2014 (Biblioteca Rafael Caldera). Prólogo de Elías Pino Iturrieta."
 resumen: "Semblanzas de los civiles que construyeron la república democrática: Gallegos, Andrés Eloy Blanco, Betancourt, Leoni, Uslar Pietri, Villalba y otros."
+alt: /en/caldera-library/la-venezuela-civil/
 descargas:
   - { archivo: caldera-la-venezuela-civil.pdf, paginas: 130, mb: 1.6 }
 ---

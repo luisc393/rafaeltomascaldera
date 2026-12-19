@@ -6,6 +6,7 @@ etapa: senador
 tipo: obra
 edicion: "Barcelona, Seix Barral, Biblioteca Breve, 1976."
 resumen: "Ensayos escritos en el monasterio de La Rábida, de donde partió Colón, sobre ciencias sociales y acción política en América Latina."
+alt: /en/caldera-library/reflexiones-de-la-rabida/
 descargas:
   - { archivo: caldera-reflexiones-de-la-rabida.pdf, paginas: 117, mb: 11.9 }
 ---

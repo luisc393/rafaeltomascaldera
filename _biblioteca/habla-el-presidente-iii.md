@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 3
 edicion: "Caracas, Ediciones de la Presidencia de la República, 1972. Período: 18 de marzo de 1971 – 2 de marzo de 1972."
 resumen: "Las ruedas de prensa semanales del presidente Caldera entre el 18 de marzo de 1971 – 2 de marzo de 1972."
+alt: /en/caldera-library/habla-el-presidente-iii/
 descargas:
   - { archivo: caldera-habla-el-presidente-iii.pdf, paginas: 688, mb: 19.5 }
 ---

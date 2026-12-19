@@ -30,6 +30,9 @@ collections:
   biblioteca:
     output: true
     permalink: /biblioteca-caldera/:name/
+  biblioteca_en:
+    output: true
+    permalink: /en/caldera-library/:name/
 defaults:
   - scope: { type: libros }
     values: { layout: libro }
@@ -43,6 +46,8 @@ defaults:
     values: { layout: escrito, lang: en }
   - scope: { type: biblioteca }
     values: { layout: biblioteca-libro }
+  - scope: { type: biblioteca_en }
+    values: { layout: biblioteca-libro, lang: en }
   - scope: { path: "" }
     values: { layout: page }
 exclude: [README.md, CLAUDE.md]

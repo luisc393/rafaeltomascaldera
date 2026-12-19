@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 4
 edicion: "Caracas, Oficina Central de Información, 1973."
 resumen: "Los discursos más importantes del cuarto año de la primera presidencia de Caldera."
+alt: /en/caldera-library/metas-de-venezuela-vii/
 descargas:
   - { archivo: caldera-metas-de-venezuela-vii.pdf, paginas: 400, mb: 43.6 }
 ---

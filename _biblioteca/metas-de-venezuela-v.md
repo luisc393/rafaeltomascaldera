@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 3
 edicion: "Caracas, Oficina Central de Información, 1972."
 resumen: "Los discursos más importantes del tercer año de la primera presidencia de Caldera."
+alt: /en/caldera-library/metas-de-venezuela-v/
 descargas:
   - { archivo: caldera-metas-de-venezuela-v.pdf, paginas: 444, mb: 51.2 }
 ---

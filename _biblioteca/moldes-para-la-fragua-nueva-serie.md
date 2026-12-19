@@ -6,6 +6,7 @@ etapa: legado
 tipo: obra
 edicion: "Caracas, Editorial Dahbar y Cyngular, 2016 (Biblioteca Rafael Caldera). Prólogo de Ramón Guillermo Aveledo."
 resumen: "Nuevos retratos de personas que Caldera admiró: De Gasperi, Eduardo Frei, Caracciolo Parra León, el padre Aguirre, Pedro Grases y otros."
+alt: /en/caldera-library/moldes-para-la-fragua-nueva-serie/
 descargas:
   - { archivo: caldera-moldes-para-la-fragua-nueva-serie.pdf, paginas: 180, mb: 0.8 }
 ---

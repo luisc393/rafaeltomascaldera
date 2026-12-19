@@ -8,6 +8,7 @@ etapa: presidencia2
 tipo: sobre
 edicion: "Caracas, Ministerio de Relaciones Exteriores, 1998."
 resumen: "Memoria de la Cumbre Iberoamericana de Margarita (noviembre de 1997), con Caldera como anfitrión."
+alt: /en/caldera-library/los-valores-eticos-de-la-democracia/
 descargas:
   - { archivo: caldera-los-valores-eticos-de-la-democracia.pdf, paginas: 292, mb: 34.6 }
 ---

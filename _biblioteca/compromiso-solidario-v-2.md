@@ -9,6 +9,7 @@ tipo: discursos
 tomo: 9
 edicion: "Caracas, Ediciones de la Presidencia de la República, 1999."
 resumen: "Discursos del quinto año de la segunda presidencia (1998). Julio de 1998 al final del mandato."
+alt: /en/caldera-library/compromiso-solidario-v-2/
 descargas:
   - { archivo: caldera-compromiso-solidario-v-2.pdf, paginas: 650, mb: 13.7 }
 ---

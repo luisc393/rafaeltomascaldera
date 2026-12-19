@@ -6,6 +6,7 @@ etapa: presidencia1
 tipo: obra
 edicion: "Caracas, República de Venezuela, 1974."
 resumen: "Balance oficial del primer gobierno: el mensaje al Congreso de 1974 y un resumen de la gestión de cinco años."
+alt: /en/caldera-library/cinco-anos-de-cambio/
 descargas:
   - { archivo: caldera-cinco-anos-de-cambio.pdf, paginas: 330, mb: 32.6 }
 ---

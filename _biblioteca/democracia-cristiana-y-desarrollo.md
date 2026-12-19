@@ -5,6 +5,7 @@ etapa: republica
 tipo: obra
 edicion: "Caracas, Colección Desarrollo y Libertad, 1964."
 resumen: "La idea cristiana del desarrollo, la justicia social internacional y la libertad política como condición del progreso de los pueblos."
+alt: /en/caldera-library/democracia-cristiana-y-desarrollo/
 descargas:
   - { archivo: caldera-democracia-cristiana-y-desarrollo.pdf, paginas: 102, mb: 9.7 }
 ---

@@ -5,6 +5,7 @@ etapa: republica
 tipo: obra
 edicion: "1.ª ed.: Buenos Aires, 1962. 3.ª ed., revisada y aumentada por el autor: Caracas, Dimensiones, 1980, con prólogo de Augusto Mijares."
 resumen: "Semblanzas de venezolanos ejemplares, de Bolívar y Bello a figuras del siglo XX, propuestos como «moldes» para forjar el carácter."
+alt: /en/caldera-library/moldes-para-la-fragua/
 descargas:
   - { archivo: caldera-moldes-para-la-fragua.pdf, paginas: 437, mb: 87.9 }
 ---

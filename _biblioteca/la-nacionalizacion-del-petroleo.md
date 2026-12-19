@@ -5,6 +5,7 @@ etapa: senador
 tipo: obra
 edicion: "1.ª ed.: Caracas, Ediciones Nueva Política, agosto de 1975. 6.ª ed. aumentada, 1976, con prólogo de Hugo Pérez La Salvia."
 resumen: "Su discurso de senador sobre la ley de nacionalización petrolera de 1975: apoyo a la decisión y crítica al artículo quinto."
+alt: /en/caldera-library/la-nacionalizacion-del-petroleo/
 descargas:
   - { archivo: caldera-la-nacionalizacion-del-petroleo.pdf, paginas: 142, mb: 14.2 }
 ---

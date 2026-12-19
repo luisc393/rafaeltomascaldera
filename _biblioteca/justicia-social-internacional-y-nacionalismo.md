@@ -7,6 +7,7 @@ etapa: presidencia1
 tipo: obra
 edicion: "Madrid, Seminarios y Ediciones, 1973."
 resumen: "Su doctrina de la justicia social internacional y del nacionalismo latinoamericano, ordenada en libro por su hijo Rafael Tomás."
+alt: /en/caldera-library/justicia-social-internacional-y-nacionalismo/
 descargas:
   - { archivo: caldera-justicia-social-internacional-y-nacionalismo.pdf, paginas: 188, mb: 12.9 }
 ---

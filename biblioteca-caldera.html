@@ -68,7 +68,7 @@ description: "La vida de Rafael Caldera (1916-2009) contada con sus libros: 58 v
       <tr>
         <td>{{ l.anio }}</td>
         <td><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.rtc %} <span class="bc-estrella" title="Con Rafael Tomás Caldera: {{ l.rtc | escape }}">★</span>{% endif %}{% if l.autor %}<br><span class="meta">{{ l.autor }}</span>{% endif %}</td>
-        <td class="bc-col-desc">{% for d in l.descargas %}<a href="{{ site.biblioteca.descargas }}{{ d.archivo }}" download>{{ d.mb | round: 0 | at_least: 1 }} MB</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</td>
+        <td class="bc-col-desc">{% for d in l.descargas %}<a href="{{ site.descargas_biblioteca }}{{ d.archivo }}" download>{{ d.mb | round: 0 | at_least: 1 }} MB</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</td>
       </tr>
     {% endfor %}
     </tbody>

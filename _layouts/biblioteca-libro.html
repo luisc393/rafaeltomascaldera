@@ -1,0 +1,36 @@
+---
+layout: default
+---
+{% assign libros = site.biblioteca | sort: "anio" %}
+{% assign etapa = site.data.caldera_etapas | where: "id", page.etapa | first %}
+{% for l in libros %}{% if l.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+{% assign iant = i | minus: 1 %}{% assign isig = i | plus: 1 %}
+<article class="wrap pagina libro-ficha bc-ficha">
+  <div class="libro-grid">
+    <div class="bc-tapa bc-{{ page.tipo }}">
+      <span class="bc-tapa-autor">{{ page.autor | default: "Rafael Caldera" }}</span>
+      <span class="bc-tapa-titulo">{{ page.title }}</span>
+      <span class="bc-tapa-anio">{{ page.anio }}</span>
+      {% if page.rtc %}<span class="bc-tapa-rtc" aria-hidden="true">★</span>{% endif %}
+    </div>
+    <div>
+      <p class="antetitulo"><a href="{{ '/biblioteca-caldera/' | relative_url }}#{{ page.etapa }}">Biblioteca Caldera</a> · {{ etapa.titulo }} · {{ page.anio }}</p>
+      <h1>{{ page.title }}</h1>
+      {% if page.subtitulo %}<p class="bc-subtitulo">{{ page.subtitulo }}</p>{% endif %}
+      <p class="meta">{% if page.autor %}{{ page.autor }}{% else %}Rafael Caldera{% endif %}{% if page.idioma %} · En {{ page.idioma }}{% endif %}</p>
+      <p class="meta">{{ page.edicion }}</p>
+      {% if page.rtc %}<p class="bc-sello"><span aria-hidden="true">★</span> Rafael Tomás Caldera: {{ page.rtc }}</p>{% endif %}
+      <p class="bc-resumen">{{ page.resumen }}</p>
+      <p class="comprar">
+        {% for d in page.descargas %}<a class="boton{% unless forloop.first %} boton-sec{% endunless %}" href="{{ site.biblioteca.descargas }}{{ d.archivo }}" download>Descargar PDF{% if d.etiqueta %} · {{ d.etiqueta }}{% endif %}</a>{% endfor %}
+      </p>
+      <p class="meta">{% for d in page.descargas %}{{ d.paginas }} páginas, {{ d.mb | round: 0 | at_least: 1 }} MB{% unless forloop.last %} · {% endunless %}{% endfor %}. Con texto buscable (OCR).</p>
+      <div class="prosa">{{ content }}</div>
+      <nav class="bc-pasos" aria-label="Libros vecinos">
+        {% if i > 0 %}{% assign l = libros[iant] %}<a href="{{ l.url | relative_url }}">← {{ l.title }} ({{ l.anio }})</a>{% else %}<span></span>{% endif %}
+        {% if isig < libros.size %}{% assign l = libros[isig] %}<a href="{{ l.url | relative_url }}">{{ l.title }} ({{ l.anio }}) →</a>{% endif %}
+      </nav>
+      <p><a class="volver" href="{{ '/biblioteca-caldera/' | relative_url }}#{{ page.etapa }}">← Volver a la Biblioteca Caldera</a></p>
+    </div>
+  </div>
+</article>

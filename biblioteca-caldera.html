@@ -1,0 +1,87 @@
+---
+permalink: /biblioteca-caldera/
+title: Biblioteca Caldera
+layout: default
+description: "La vida de Rafael Caldera (1916-2009) contada con sus libros: 58 volúmenes para leer y descargar, con resumen y descripción de cada uno."
+---
+{% assign libros = site.biblioteca | sort: "anio" %}
+{% assign romanos = "I,II,III,IV,V,VI,VII,VIII" | split: "," %}
+<header class="bc-cab">
+  <div class="wrap">
+    <p class="antetitulo">Biblioteca Caldera</p>
+    <h1>Una vida en libros</h1>
+    <p class="entradilla">La vida de Rafael Caldera (1916–2009), padre de Rafael Tomás, contada con los libros que escribió, los que reunieron sus palabras y los que se escribieron sobre él. Son {{ libros | size }} volúmenes; cada uno tiene su ficha, con resumen y descarga en PDF.</p>
+    <p class="bc-nota">Rafael Tomás Caldera preparó, ordenó, prologó o corrigió varios de estos libros, desde el <em>Ideario</em> de 1970, que editó con veinticuatro años. Llevan una estrella <span class="bc-estrella" aria-hidden="true">★</span>.</p>
+  </div>
+  <div class="wrap">
+    <div class="bc-linea" aria-label="Línea de vida, 1916 a 2016">
+      {% for e in site.data.caldera_etapas %}{% assign a = e.anios | split: "–" %}{% assign ini = a[0] | plus: 0 %}{% assign fin = a[1] | plus: 0 %}
+      <a class="bc-tramo" href="#{{ e.id }}" style="--ini: {{ ini | minus: 1916 }}; --fin: {{ fin | minus: 1916 }}"><span>{{ romanos[forloop.index0] }}<small>{{ ini }}</small></span></a>{% endfor %}
+      {% for l in libros %}<a class="bc-punto bc-{{ l.tipo }}{% if l.rtc %} bc-rtc{% endif %}" href="{{ l.url | relative_url }}" style="--x: {{ l.anio | minus: 1916 }}" data-anio="{{ l.anio }}" title="{{ l.title | escape }} ({{ l.anio }})"><span class="sr">{{ l.title }}</span></a>{% endfor %}
+    </div>
+  </div>
+</header>
+
+<div class="wrap bc-leyenda" aria-hidden="true">
+  <span><i class="bc-muestra bc-obra"></i>Libros de Rafael Caldera</span>
+  <span><i class="bc-muestra bc-discursos"></i>Discursos y ruedas de prensa</span>
+  <span><i class="bc-muestra bc-sobre"></i>Sobre Rafael Caldera</span>
+  <span><b class="bc-estrella">★</b> Con la mano de Rafael Tomás</span>
+</div>
+
+{% for e in site.data.caldera_etapas %}
+{% assign del_tramo = libros | where: "etapa", e.id %}
+<section class="bc-etapa" id="{{ e.id }}">
+  <div class="wrap">
+    <div class="bc-etapa-texto">
+      <div>
+        <p class="bc-num">{{ romanos[forloop.index0] }} · {{ e.anios }}</p>
+        <h2>{{ e.titulo }}</h2>
+        <p>{{ e.texto }}</p>
+      </div>
+      <ol class="bc-hitos">
+        {% for h in e.hitos %}<li{% if h.rtc %} class="bc-hito-rtc"{% endif %}><b>{{ h.anio }}</b> {{ h.texto }}</li>{% endfor %}
+      </ol>
+    </div>
+    {% if del_tramo.size > 0 %}
+    <div class="bc-estante">
+      {% for l in del_tramo %}{% assign pg = l.descargas[0].paginas | default: 200 %}
+      <a class="bc-lomo bc-{{ l.tipo }}" href="{{ l.url | relative_url }}" style="--pg: {{ pg }}" aria-label="{{ l.title | escape }}, {{ l.anio }}{% if l.rtc %}. Con Rafael Tomás Caldera: {{ l.rtc | escape }}{% endif %}">
+        <span class="bc-lomo-titulo">{{ l.lomo | default: l.title }}</span>
+        {% if l.rtc %}<span class="bc-lomo-rtc" aria-hidden="true">★</span>{% endif %}
+        <span class="bc-lomo-anio">{{ l.anio }}</span>
+      </a>{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endfor %}
+
+<section class="wrap bc-indice" id="indice">
+  <h2>Índice de la biblioteca</h2>
+  <p class="meta">Todos los libros en orden cronológico, con enlace a su ficha y a la descarga.</p>
+  <table>
+    <thead><tr><th>Año</th><th>Libro</th><th class="bc-col-desc">PDF</th></tr></thead>
+    <tbody>
+    {% for l in libros %}
+      <tr>
+        <td>{{ l.anio }}</td>
+        <td><a href="{{ l.url | relative_url }}">{{ l.title }}</a>{% if l.rtc %} <span class="bc-estrella" title="Con Rafael Tomás Caldera: {{ l.rtc | escape }}">★</span>{% endif %}{% if l.autor %}<br><span class="meta">{{ l.autor }}</span>{% endif %}</td>
+        <td class="bc-col-desc">{% for d in l.descargas %}<a href="{{ site.biblioteca.descargas }}{{ d.archivo }}" download>{{ d.mb | round: 0 | at_least: 1 }} MB</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  <p class="meta bc-fuente">Los PDF proceden del archivo de la Fundación Tomás Liscano; fueron comprimidos y llevan reconocimiento de texto (OCR), de modo que se puede buscar y copiar en ellos. Rafael Tomás Caldera escribió sobre su padre <a href="{{ '/libros/la-leccion-perenne-de-rafael-caldera/' | relative_url }}"><em>La lección perenne de Rafael Caldera</em></a>.</p>
+</section>
+
+<script>
+  // Apila los puntos de la línea de vida que caen en el mismo año.
+  (function () {
+    var n = {};
+    document.querySelectorAll('.bc-punto').forEach(function (p) {
+      var a = p.dataset.anio; n[a] = (n[a] || 0) + 1;
+      p.style.setProperty('--y', n[a] - 1);
+    });
+  })();
+</script>

@@ -60,3 +60,6 @@ Los textos de la edición de *Papel Literario* (El Nacional, 15 de noviembre de 
 ## Biblioteca Caldera
 
 La página `/biblioteca-caldera/` cuenta la vida de Rafael Caldera (padre) por etapas, con sus libros como lomos en un estante. Las etapas y sus hitos están en `_data/caldera_etapas.yml`; cada libro es un archivo en `_biblioteca/` con `anio`, `etapa` (el `id` de una etapa), `tipo` (`obra`, `discursos` o `sobre`), `resumen`, `edicion`, `rtc` (opcional: qué hizo Rafael Tomás en ese libro; le pone la estrella) y `descargas`. Los PDF no están en el repositorio: se descargan desde la dirección `descargas_biblioteca` de `_config.yml` (la publicación «biblioteca-caldera» de este repositorio en GitHub).
+
+
+Si una publicación de GitHub Pages se queda en cola sin arrancar, un nuevo commit en `main` lanza una publicación nueva.
